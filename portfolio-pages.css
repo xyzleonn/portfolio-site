@@ -26,6 +26,11 @@
 .code-art .code-accent { color: #a9c5d9; }
 .subpage-footer { min-height: 100px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; color: #929da1; font-size: 10px; }
 .subpage-footer a:not(.wordmark) { color: #c7d4da; }
+.photo-gallery { columns: 3; column-gap: 14px; }
+.photo-frame { display: inline-block; width: 100%; margin: 0 0 14px; overflow: hidden; break-inside: avoid; border: 1px solid rgba(221,235,243,.14); border-radius: 12px; background: #141b1f; }
+.photo-frame img { display: block; width: 100%; height: auto; }
+.gfx-image-art img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; padding: 18px; object-fit: contain; }
+.gfx-image-art { min-height: 400px; }
 @media (max-width: 640px) {
   .subpage-main { width: calc(100% - 40px); }
   .subpage-hero { min-height: 330px; padding: 80px 0 48px; }
@@ -34,10 +39,14 @@
   .subpage-content { padding: 38px 0 64px; }
   .subpage-grid { grid-template-columns: 1fr; gap: 13px; }
   .subpage-art { min-height: 260px; }
+  .photo-gallery { columns: 2; column-gap: 9px; }
+  .photo-frame { margin-bottom: 9px; }
+  .gfx-image-art { min-height: 320px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .subpage-card { transition: transform .25s cubic-bezier(.23, 1, .32, 1), border-color .25s ease; }
   @media (hover: hover) and (pointer: fine) {
     .subpage-card:hover { transform: translateY(-3px); border-color: rgba(169,207,232,.4); }
+    .photo-frame:hover img { transform: scale(1.025); }
   }
 }
