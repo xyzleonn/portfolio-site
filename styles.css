@@ -330,7 +330,9 @@ body {
 .project-card--kino .visual-note { left: 21px; bottom: 13px; z-index: 3; color: rgba(230,239,244,.65); }
 .project-card--lab .visual-note { left: 21px; bottom: 13px; z-index: 3; color: rgba(230,239,244,.65); }
 .lab-art { background: radial-gradient(ellipse at 50% 100%, #342f4b, #101417 72%); }
-.browser-frame--lab { border-color: rgba(177,159,236,.28); }
+.browser-frame--lab { width: 92%; height: auto; border-color: rgba(177,159,236,.28); }
+.browser-frame--lab .browser-viewport { height: auto; aspect-ratio: 2222 / 1024; }
+.browser-frame--lab .browser-viewport img { height: auto; aspect-ratio: 2222 / 1024; object-fit: contain; }
 .browser-frame--lab .browser-toolbar { background: linear-gradient(180deg, #292630, #1a1920); }
 .browser-frame--lab .browser-viewport img { object-position: center 25%; }
 .kino-art { background: radial-gradient(ellipse at 50% 100%, #293641, #101417 72%); }
@@ -386,6 +388,7 @@ body {
   .project-art { height: 270px; }
   .project-card--kino .project-art, .project-card--lab .project-art { height: 330px; min-height: 0; }
   .browser-frame { width: 94%; height: 78%; border-radius: 9px; }
+  .browser-frame--lab { width: 96%; height: auto; }
   .browser-toolbar { height: 29px; padding: 0 8px; grid-template-columns: auto minmax(0, 1fr) auto; gap: 7px; font-size: 7px; }
   .browser-dots { gap: 3px; }
   .browser-dots i { width: 5px; height: 5px; }
