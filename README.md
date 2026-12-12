@@ -1,11 +1,14 @@
+> [!IMPORTANT]
+> **Legacy copy — no longer the active source.** Active development and the live GitHub Pages site are in [`xyzleonn/xyzleonn.github.io`](https://github.com/xyzleonn/xyzleonn.github.io). Visit **[xyzleonn.github.io](https://xyzleonn.github.io/)** for the current portfolio.
+
 <div align="center">
   <img src="assets/readme-cover.svg" alt="Leon — creative developer portfolio" width="100%" />
 
   <p>
-    <a href="https://xyzleonn.github.io/portfolio-site/">Live portfolio</a>
-    · <a href="https://xyzleonn.github.io/portfolio-site/photography/">Photography</a>
-    · <a href="https://xyzleonn.github.io/portfolio-site/vibecoding/">Vibecoding</a>
-    · <a href="https://xyzleonn.github.io/portfolio-site/gfx/">GFX</a>
+    <a href="https://xyzleonn.github.io/">Live portfolio</a>
+    · <a href="https://xyzleonn.github.io/photography/">Photography</a>
+    · <a href="https://xyzleonn.github.io/vibecoding/">Vibecoding</a>
+    · <a href="https://xyzleonn.github.io/gfx/">GFX</a>
   </p>
 
   <p><strong>A small home for thoughtful interfaces, visual experiments, and useful digital things.</strong></p>
